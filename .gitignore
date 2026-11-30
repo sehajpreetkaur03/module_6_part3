@@ -1,0 +1,4 @@
+# Do not put the screenshot Word file in this repository.
+*.docx
+*.pdf
+*.zip
